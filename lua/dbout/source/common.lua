@@ -251,7 +251,7 @@ function M:get_completions(bufnr, start_col, cursor, callback)
 
     if not qualifier then
       for _, table in ipairs(state.tables) do
-        add_item(table.table_name, vim.lsp.protocol.CompletionItemKind.Text)
+        add_item(table.table_name, vim.lsp.protocol.CompletionItemKind.Struct)
       end
     end
 
